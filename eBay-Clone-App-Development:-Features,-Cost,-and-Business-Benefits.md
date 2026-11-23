@@ -1,3 +1,4 @@
+<img width="1731" height="909" alt="926ef133-95df-485e-98e0-2aea933b735c" src="https://github.com/user-attachments/assets/9ea241ad-41a2-423e-ab59-8d3c7da67d4e" />
 
 ## Introduction
 
@@ -187,4 +188,3 @@ Before buying, check that the vendor offers:
 An eBay clone gives entrepreneurs a faster, cheaper way to enter the online auction market without giving up control. Whether you start with a ready-made script and customize it later, or commission a fully custom build, success comes down to choosing the right features, building seller trust, and iterating from real user feedback.
 
 👉 Explore the product, live demos, and pricing: **[Sangvish eBay Clone](https://sangvish.com/ebay-clone/)**
-<img width="1731" height="909" alt="926ef133-95df-485e-98e0-2aea933b735c" src="https://github.com/user-attachments/assets/9ea241ad-41a2-423e-ab59-8d3c7da67d4e" />
